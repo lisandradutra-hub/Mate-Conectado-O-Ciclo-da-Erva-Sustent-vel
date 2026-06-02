@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Mate Conectado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mate Conectado 🧉</h1>
+        <p>Descubra o impacto ecológico da produção de erva-mate</p>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2>Configure sua Produção de Erva-Mate</h2>
+            
+            <label for="cultivo">Tipo de Cultivo:</label>
+            <select id="cultivo">
+                <option value="agrofloresta">Agroflorestal (Sombra das árvores nativas)</option>
+                <option value="monocultura">Monocultura a Pleno Sol (Sem árvores em volta)</option>
+            </select>
+
+            <label for="secagem">Processo de Secagem:</label>
+            <select id="secagem">
+                <option value="biomassa">Secador Moderno a Biomassa Sustentável</option>
+                <option value="lenha-comum">Secador Antigo (Alto consumo de lenha nativa)</option>
+            </select>
+
+            <button onclick="analisarProducao()">Avaliar Sustentabilidade</button>
+        </section>
+
+        <section class="resultado-container">
+            <h2>Selo do Seu Produto</h2>
+            <div id="resultado-selo">Selecione as opções e clique em avaliar.</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Agrinho 2026 - Equilíbrio entre a tradição do mate e o futuro do planeta.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
